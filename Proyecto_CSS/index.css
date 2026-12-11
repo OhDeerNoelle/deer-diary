@@ -1,0 +1,119 @@
+/* 
+    INDEX css for the Oh.Deer.Noelle Blog
+*/
+
+
+/* BODY SECTION */
+body {
+    background-color: #D6C1B4;
+}
+/* BODY SECTION*/
+
+
+/* HEADER SECTION */
+.up {
+    background-image: url(deer_pattern.jpg);
+
+    border: solid 2px;
+}
+
+.up h1 {
+    text-align: center;
+}
+
+.up p {
+    text-align: center;   
+}
+/* HEADER SECTION */
+
+/* MENU */
+.menu {
+    display: grid;
+    /* 220px para .left-menu | el resto (1fr) para .right-menu */
+    grid-template-columns: 220px 1fr; 
+    gap: 15px; /* Espacio de separación entre la caja izquierda y la derecha */
+    align-items: start;
+}
+/* MENU */
+
+/* LEFT-MENU SECTION */
+.left-menu {
+    background-color: #e8d8ce;
+    border: solid 2px #2b1d12;
+    padding: 15px;
+    box-shadow: 4px 4px 0px #8c6d53;
+    margin-top: 100%;
+}
+.left-menu h2 {
+    margin-top: 0;
+    font-size: 1.2rem;
+    text-align: center;
+    border-bottom: 1.5px solid #2b1d12;
+    padding-bottom: 8px;
+}
+.link-left-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.link-left-menu a {
+    display: block;
+    background-color: #f5ebe0;
+    color: #2b1d12;
+    text-decoration: none;
+    text-align: center;
+    padding: 8px 10px;
+    border: 1.5px solid #2b1d12;
+    font-weight: bold;
+    transition: 0.1s;
+}
+.link-left-menu a:hover {
+    background-color: #a67b5b;
+    color: #fff;
+    transform: translate(2px, 2px);
+}
+
+/* LEFT-MENU SECTION */
+
+/* RIGHT MENU */
+.right-menu {
+    background-color: #e8d8ce;
+    border: solid 2px #2b1d12;
+    padding: 15px;
+    box-shadow: 4px 4px 0px #8c6d53;
+    margin-top: 3%;
+
+    max-height: 650px; /* Box max height */
+    overflow-y: auto;  /*When show bar*/
+}
+
+.right-menu article{
+    border: solid 2px #2b1d12;
+}
+.right-menu h3{
+    text-align: center;
+}
+
+.blog-entry {
+    padding: 10px;
+    margin: 10px;
+    background-color: #f5ebe0;
+}
+.date-entry {
+    text-align: center;
+}
+.img-entry{
+    display: block;       /* Image to box */
+    margin-left: auto;
+    margin-right: auto;   
+    max-width: 100%;
+}
+/* RIGHT MENU */
+
+/* FOOTER */
+.down {
+    text-align: center;
+    border: solid 2px #2b1d12;
+    margin-top: 20px;
+}
+/* FOOTER */
